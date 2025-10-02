@@ -5,3 +5,5 @@
 - 🌱 I’m currently learning about Stable Diffusion.
 
 - 📫 You can reach me by e-mail: kacperlesniewski4@gmail.com
+
+![Leetcode Stats](https://leetcard.jacoblin.cool/S4vyss)
